@@ -179,7 +179,7 @@ function App() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 py-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="fade-in">
-              <h1 className="text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-bold text-white mb-8 leading-tight break-words">
+              <h1 className="text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-bold text-white mb-8 leading-tight break-words">
                 PREMIUM
               </h1>
               <p className="text-lg md:text-xl text-white/90 mb-8 leading-relaxed max-w-xl">
